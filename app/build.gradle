@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application'
+}
+
+def geminiApiKey = providers.gradleProperty('GEMINI_API_KEY').getOrElse('')
+
+android {
+    namespace 'com.example.myai'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.example.myai"
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+        buildConfigField 'String', 'GEMINI_API_KEY', "\"${geminiApiKey}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.core:core:1.12.0'
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="स्टेटस जाँच रहा है..."
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/permBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Floating Mic और कंट्रोल चालू करें" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="कैसे चलाएं:\n1. ऊपर वाला बटन दबाकर 'My AI Assistant' ON करें।\n2. स्क्रीन पर नीला 🎤 बटन आ जाएगा।\n3. किसी भी ऐप में जाकर 🎤 दबाएं और बोलें: 'नीचे स्क्रॉल करो', 'YouTube खोलो', या कोई भी सवाल पूछें!"
+        android:textSize="15sp" />
+
+    <EditText
+        android:id="@+id/inputBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:hint="या यहाँ लिखकर टेस्ट करें..."
+        android:inputType="text"
+        android:singleLine="true" />
+
+    <Button
+        android:id="@+id/sendBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="कमांड भेजें" />
+</LinearLayout>
