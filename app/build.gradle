@@ -6,12 +6,12 @@ def geminiApiKey = providers.gradleProperty('GEMINI_API_KEY').getOrElse('')
 
 android {
     namespace 'com.example.myai'
-    compileSdk 33
+    compileSdk 34
 
     defaultConfig {
         applicationId "com.example.myai"
         minSdk 26
-        targetSdk 33
+        targetSdk 34
         versionCode 1
         versionName "1.0"
         buildConfigField 'String', 'GEMINI_API_KEY', "\"${geminiApiKey}\""
